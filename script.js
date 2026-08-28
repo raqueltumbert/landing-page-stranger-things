@@ -74,7 +74,7 @@ grupoTextoSplit.forEach((textoUnicoSplit) => {
 });
 }
 
-animarPagina()
+
 
 const tl = gsap.timeline({
     onComplete(){
